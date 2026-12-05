@@ -21,6 +21,25 @@ class TodoRepository implements TodoRepositoryInterface
         }
     }
 
+    public function find(int $id)
+    {
+        try {
+            $todo = Todo::find($id);
+            if ($todo) {
+                return jsonResponse([
+                    'todo' => $todo,
+                ]);
+            }
+            return jsonResponse([
+                'message' => 'Todo item not found',
+            ], 404);
+        } catch (Throwable $e) {
+            return jsonResponse([
+                'message' => 'Failed to retrieve todo item',
+            ], 500);
+        }
+    }
+
     public function update(int $id, array $data)
     {
         try {

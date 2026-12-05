@@ -31,9 +31,7 @@ class TodoController extends BaseController
      */
     public function show($id)
     {
-        return jsonResponse([
-            'todo' => Todo::find($id)
-        ]);
+        return $this->todo->find($id);
     }
 
     /**
