@@ -126,6 +126,7 @@ Interface:
 
 The repository interface defines:
 - `create(array $attribute)`
+- `find(int $id)`
 - `update(int $id, array $attribute)`
 - `delete(int $id)`
 
