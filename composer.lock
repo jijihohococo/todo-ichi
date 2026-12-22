@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "jijihohococo/ichi-orm",
-            "version": "3.5.3",
+            "version": "3.5.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jijihohococo/ichi-orm.git",
-                "reference": "6e4c39c8696c981be30b135e328183f5c5b0553d"
+                "reference": "b060064d83a320cb7da2236d00baec1dea51bad7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jijihohococo/ichi-orm/zipball/6e4c39c8696c981be30b135e328183f5c5b0553d",
-                "reference": "6e4c39c8696c981be30b135e328183f5c5b0553d",
+                "url": "https://api.github.com/repos/jijihohococo/ichi-orm/zipball/b060064d83a320cb7da2236d00baec1dea51bad7",
+                "reference": "b060064d83a320cb7da2236d00baec1dea51bad7",
                 "shasum": ""
             },
             "require": {
@@ -55,10 +55,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jijihohococo/ichi-orm/issues",
-                "source": "https://github.com/jijihohococo/ichi-orm/tree/3.5.3"
+                "source": "https://github.com/jijihohococo/ichi-orm/tree/3.5.4"
             },
-            "time": "2026-12-12T07:23:45+00:00",
-            "published-time": "2026-12-12T07:26:46+00:00"
+            "time": "2026-12-22T02:07:36+00:00",
+            "published-time": "2026-12-22T02:11:01+00:00"
         },
         {
             "name": "jijihohococo/ichi-route",
