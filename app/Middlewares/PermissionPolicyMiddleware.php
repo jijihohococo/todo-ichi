@@ -9,17 +9,7 @@ class PermissionPolicyMiddleware extends MainMiddleware
 
 	public function handle()
 	{
-		header(
-			'Permissions-Policy: ' .
-    		'camera=(), ' .
-    		'microphone=(), ' .
-    		'geolocation=(), ' .
-    		'usb=(), ' .
-    		'payment=(), ' .
-    		'accelerometer=(), ' .
-    		'gyroscope=(), ' .
-    		'magnetometer=()'
-		);
+		permissionPolicy();
 		return $this->next();
 	}
 }

@@ -7,7 +7,7 @@ function api(Route $route): void
     $route->group(
         [
             'url_group' => 'api',
-            'middleware' => 'JiJiHoHoCoCo\IchiRoute\Middleware\APIMiddleware'
+            'middleware' => ['JiJiHoHoCoCo\IchiRoute\Middleware\APIMiddleware']
         ],
         function () {
             $this->get('/todos', 'API\TodoController@index');

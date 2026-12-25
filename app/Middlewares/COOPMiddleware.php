@@ -9,9 +9,7 @@ class COOPMiddleware extends MainMiddleware
 
 	public function handle()
 	{
-		header(
-			'Cross-Origin-Opener-Policy: same-origin'
-		);
+		coop();
 		return $this->next();
 	}
 }
