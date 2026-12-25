@@ -11,10 +11,20 @@ class SecurityHeadersMiddleware extends MainMiddleware
 	{
 		$nonce = base64_encode(random_bytes(16));
 
+        $viteConfig = getViteConfig();
+
+        $vite = $viteConfig['isDevelopment']
+            ? " {$viteConfig['viteBaseUrl']} ws://localhost:" . (gete('VITE_PORT') ?: '5173')
+            : '';
+
+        $styleSrc = $viteConfig['isDevelopment']
+            ? "style-src 'self' 'unsafe-inline'{$vite}"
+            : "style-src 'self' 'nonce-{$nonce}'";
+
 		$policy = [
             "default-src 'self'",
-            "script-src 'self' 'nonce-{$nonce}'",
-            "style-src 'self' 'nonce-{$nonce}'",
+            "script-src 'self' 'nonce-{$nonce}'{$vite}",
+            $styleSrc,
             "img-src 'self' data:",
             "font-src 'self'",
             "connect-src 'self'",
