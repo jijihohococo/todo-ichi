@@ -36,7 +36,10 @@ class Kernel
             coop();
             permissionPolicy();
             securityHeaders();
-            return view('errors/error', ['message' => $message, 'code' => $code]);
+            return view('errors/error', [
+                'message' => $message, 
+                'code' => $code
+            ]);
         });
 
         web($route);

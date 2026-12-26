@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/css/error.css">
-  <title> <?php echo $code; ?> - Error</title>
-</head>
-<body>
-  <header>
-    <h1><?php echo $code; ?> - Error</h1>
-  </header>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/error.css">
+    <title> <?php echo $code; ?> - Error</title>
+  </head>
+  <body>
+    <header>
+      <h1><?php echo $code; ?> - Error</h1>
+    </header>
 
-  <section>
-    <p><?php echo $message; ?></p>
-  </section>
-</body>
+    <section>
+      <p><?php echo $message; ?></p>
+    </section>
+  </body>
 </html>
