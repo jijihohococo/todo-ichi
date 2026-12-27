@@ -118,16 +118,16 @@
         },
         {
             "name": "jijihohococo/ichi-template",
-            "version": "2.4.8",
+            "version": "2.4.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jijihohococo/ichi-template.git",
-                "reference": "d90f8b3688e43da50a29ad7920a6d675cb9693e8"
+                "reference": "68b94df353526bf37942af381fb045889d09417b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jijihohococo/ichi-template/zipball/d90f8b3688e43da50a29ad7920a6d675cb9693e8",
-                "reference": "d90f8b3688e43da50a29ad7920a6d675cb9693e8",
+                "url": "https://api.github.com/repos/jijihohococo/ichi-template/zipball/68b94df353526bf37942af381fb045889d09417b",
+                "reference": "68b94df353526bf37942af381fb045889d09417b",
                 "shasum": ""
             },
             "require": {
@@ -162,10 +162,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jijihohococo/ichi-template/issues",
-                "source": "https://github.com/jijihohococo/ichi-template/tree/2.4.8"
+                "source": "https://github.com/jijihohococo/ichi-template/tree/2.4.9"
             },
-            "time": "2026-12-27T18:15:41+00:00",
-            "published-time": "2026-12-27T18:17:17+00:00"
+            "time": "2026-12-27T19:07:02+00:00",
+            "published-time": "2026-12-27T19:08:43+00:00"
         },
         {
             "name": "jijihohococo/ichi-validation",
