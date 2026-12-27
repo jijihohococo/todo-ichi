@@ -7,6 +7,20 @@ use Throwable;
 
 class TodoRepository implements TodoRepositoryInterface
 {
+    public function all()
+    {
+        try {
+            $todos = Todo::orderBy('id', 'desc')->get();
+            return jsonResponse([
+                'todos' => $todos,
+            ]);
+        } catch (Throwable $e) {
+            return jsonResponse([
+                'message' => 'Failed to retrieve todo items',
+            ], 500);
+        }
+    }
+
     public function create(array $data)
     {
         try {

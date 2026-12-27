@@ -21,9 +21,7 @@ class TodoController extends BaseController
      */
     public function index()
     {
-        return jsonResponse([
-            'todos' => Todo::orderBy('id', 'desc')->get()
-        ]);
+        return $this->todo->all();
     }
 
     /**
