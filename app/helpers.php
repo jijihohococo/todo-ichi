@@ -32,22 +32,22 @@ function coop()
 {
     header(
         'Cross-Origin-Opener-Policy: same-origin'
-	);
+    );
 }
 
 function permissionPolicy()
 {
     header(
-		'Permissions-Policy: ' .
-    	'camera=(), ' .
-    	'microphone=(), ' .
-    	'geolocation=(), ' .
-    	'usb=(), ' .
-    	'payment=(), ' .
-    	'accelerometer=(), ' .
-    	'gyroscope=(), ' .
-    	'magnetometer=()'
-	);
+        'Permissions-Policy: ' .
+        'camera=(), ' .
+        'microphone=(), ' .
+        'geolocation=(), ' .
+        'usb=(), ' .
+        'payment=(), ' .
+        'accelerometer=(), ' .
+        'gyroscope=(), ' .
+        'magnetometer=()'
+    );
 }
 
 function securityHeaders()
@@ -64,7 +64,7 @@ function securityHeaders()
         ? "style-src 'self' 'unsafe-inline'{$vite}"
         : "style-src 'self' 'nonce-{$nonce}'";
 
-	$policy = [
+    $policy = [
         "default-src 'self'",
         "script-src 'self' 'nonce-{$nonce}'{$vite}",
         $styleSrc,
@@ -81,7 +81,7 @@ function securityHeaders()
         'Content-Security-Policy: ' . implode('; ', $policy)
     );
 
-	header('X-Content-Type-Options: nosniff');
+    header('X-Content-Type-Options: nosniff');
     header('X-Frame-Options: DENY');
     header('Referrer-Policy: strict-origin-when-cross-origin');
 }

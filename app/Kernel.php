@@ -37,7 +37,7 @@ class Kernel
             permissionPolicy();
             securityHeaders();
             return view('errors/error', [
-                'message' => $message, 
+                'message' => $message,
                 'code' => $code
             ]);
         });
