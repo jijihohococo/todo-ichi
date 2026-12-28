@@ -125,12 +125,14 @@ Interface:
 `app/Repositories/TodoRepositoryInterface.php`
 
 The repository interface defines:
+- `all()`
 - `create(array $attribute)`
 - `find(int $id)`
 - `update(int $id, array $attribute)`
 - `delete(int $id)`
 
 When adding repository operations:
+- Declare new operations in TodoRepositoryInterface before implementing them in TodoRepository.
 - Keep the implementation consistent with the interface.
 - Handle missing records appropriately.
 - Return consistent JSON responses.
