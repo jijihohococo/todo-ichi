@@ -64,22 +64,24 @@ function securityHeaders()
         ? "style-src 'self' 'unsafe-inline'{$vite}"
         : "style-src 'self' 'nonce-{$nonce}'";
 
+    $connectSrc = $viteConfig['isDevelopment']
+        ? "connect-src 'self' {$viteConfig['viteBaseUrl']} ws://localhost:" . (gete('VITE_PORT') ?: '5173')
+        : "connect-src 'self'";
+
     $policy = [
         "default-src 'self'",
         "script-src 'self' 'nonce-{$nonce}'{$vite}",
         $styleSrc,
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self'",
+        $connectSrc,
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
         "frame-ancestors 'none'",
     ];
 
-    header(
-        'Content-Security-Policy: ' . implode('; ', $policy)
-    );
+    header('Content-Security-Policy: ' . implode('; ', $policy));
 
     header('X-Content-Type-Options: nosniff');
     header('X-Frame-Options: DENY');
