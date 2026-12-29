@@ -1,7 +1,8 @@
 <?php
 $styles = !$isDevelopment
-    ? "\n    " . '<link rel="stylesheet" href="/vue/main.css">'
+    ? '<link rel="stylesheet" href="/vue/main.css">'
     : '';
+$styles = $styles . "\n";
 
 $scripts = $isDevelopment
     ? implode("\n    ", [
@@ -9,6 +10,7 @@ $scripts = $isDevelopment
         '<script type="module" src="' . e($viteBaseUrl) . '/src/vue/main.js"></script>',
     ])
     : '<script type="module" src="/vue/app.js"></script>';
+$scripts = $scripts . "\n";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -16,10 +18,11 @@ $scripts = $isDevelopment
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo Ichi</title>
-    <link rel="icon" href="/favicon.ico" sizes="any"><?= $styles . "\n" ?>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <?= $styles ?>
   </head>
   <body>
     <div id="vue-app"></div>
-    <?= $scripts . "\n" ?>
+    <?= $scripts ?>
   </body>
 </html>
