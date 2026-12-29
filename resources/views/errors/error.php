@@ -10,7 +10,6 @@
     <header>
       <h1><?php echo $code; ?> - Error</h1>
     </header>
-
     <section>
       <p><?php echo $message; ?></p>
     </section>
