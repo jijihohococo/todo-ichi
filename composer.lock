@@ -169,16 +169,16 @@
         },
         {
             "name": "jijihohococo/ichi-validation",
-            "version": "1.8.4",
+            "version": "1.8.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jijihohococo/ichi-validation.git",
-                "reference": "82df5256c141d927b5da3416baa4fcf8541703c0"
+                "reference": "39a65e9a0b2571473fddab243fd5fd8b3b7f1765"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jijihohococo/ichi-validation/zipball/82df5256c141d927b5da3416baa4fcf8541703c0",
-                "reference": "82df5256c141d927b5da3416baa4fcf8541703c0",
+                "url": "https://api.github.com/repos/jijihohococo/ichi-validation/zipball/39a65e9a0b2571473fddab243fd5fd8b3b7f1765",
+                "reference": "39a65e9a0b2571473fddab243fd5fd8b3b7f1765",
                 "shasum": ""
             },
             "require": {
@@ -214,10 +214,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jijihohococo/ichi-validation/issues",
-                "source": "https://github.com/jijihohococo/ichi-validation/tree/1.8.4"
+                "source": "https://github.com/jijihohococo/ichi-validation/tree/1.8.5"
             },
-            "time": "2026-12-12T07:23:20+00:00",
-            "published-time": "2026-12-12T07:24:43+00:00"
+            "time": "2026-12-29T17:20:58+00:00",
+            "published-time": "2026-12-29T17:22:33+00:00"
         },
         {
             "name": "jijihohococo/php-env",
